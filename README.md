@@ -8,7 +8,7 @@ Adaptación digital del juego de mesa **Cave Evil** (reglamento *Rules of War* 2
 2. Guárdalo en tu escritorio.
 3. Haz doble clic: se abre en el navegador y **funciona sin internet**. Un solo archivo (~16 MB) con todo dentro: reglas del juego, cartas, fichas, IA entrenada y los PDF del reglamento y la FAQ.
 
-En el menú del juego aparece «Sin conexión: listo» cuando todo está disponible sin red. Las partidas guardadas se quedan en tu navegador.
+En el juego, la sección «Sin conexión» muestra «✓ Esta es la versión sin conexión: todo el juego va dentro de este archivo». Las partidas guardadas se quedan en tu navegador.
 
 ## 🌐 Versión web
 
