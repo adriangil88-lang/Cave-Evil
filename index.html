@@ -1,0 +1,27 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cave Evil</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="theme-color" content="#0e0b0d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<script>(function(){var d=document.documentElement,st=false;try{st=!!(navigator.standalone||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches));}catch(e){}d.className+=st?" standalone":" embedded";})();</script>
+<link rel="stylesheet" href="css/app.css">
+<div id="app">
+  <div id="menu" class="screen"></div>
+  <div id="game" class="screen" hidden>
+    <header id="top"></header>
+    <main id="stage"><canvas id="cv"></canvas><div id="hint"></div><div id="toast"></div>
+      <div id="tools"></div></main>
+    <aside id="side"></aside>
+    <footer id="dock"></footer>
+  </div>
+  <div id="modal" hidden></div>
+</div>
+<script src="data/cards_data.js"></script><script src="data/docs_data.js"></script>
+<script src="js/core.js"></script><script src="js/art.js"></script><script src="js/setup.js"></script><script src="js/board.js"></script>
+<script src="js/combat.js"></script><script src="js/dig.js"></script><script src="js/events.js"></script>
+<script src="js/turn.js"></script><script src="js/ai.js"></script><script src="js/weights.js"></script>
+<script src="js/rules.js"></script><script src="js/ui.js"></script><script src="js/ui2.js"></script>
